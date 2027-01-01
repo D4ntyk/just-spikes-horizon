@@ -1,0 +1,52 @@
+{
+  "template": "minecraft:gold_block",
+  "item": false,
+  "block_item": "just_spikes:golden_spikes",
+  "properties": {
+    "hardness": 3.0,
+    "explosion_resistance": 6.0,
+    "requires_tool": false,
+    "occludes": false,
+    "push_reaction": "IMMOVEABLE"
+  },
+  "state_properties": {
+    "blunt": {
+      "type": "boolean"
+    },
+    "powered": {
+      "type": "boolean"
+    },
+    "waterlogged": {
+      "type": "boolean"
+    }
+  },
+  "default_state": {
+    "blunt": "false",
+    "powered": "false",
+    "waterlogged": "false"
+  },
+  "shapes": {
+    "default": [
+      [
+        0,
+        0,
+        0,
+        1,
+        0.875,
+        1
+      ]
+    ]
+  },
+  "collision_shapes": {
+    "default": [
+      [
+        0,
+        0,
+        0,
+        1,
+        0.5,
+        1
+      ]
+    ]
+  }
+}

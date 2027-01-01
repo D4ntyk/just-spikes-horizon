@@ -1,0 +1,10 @@
+{
+  "template": "minecraft:copper_sword",
+  "block": "just_spikes:copper_spikes",
+  "components": {
+    "minecraft:item_name": {
+      "translate": "block.just_spikes.copper_spikes"
+    },
+    "!minecraft:tool": {}
+  }
+}

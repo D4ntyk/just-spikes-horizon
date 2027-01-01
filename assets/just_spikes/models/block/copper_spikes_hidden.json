@@ -1,0 +1,6 @@
+{
+  "parent": "just_spikes:block/spikes_hidden",
+  "textures": {
+    "spike": "just_spikes:block/copper_spikes"
+  }
+}

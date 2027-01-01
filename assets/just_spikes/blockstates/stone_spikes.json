@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "blunt=false,powered=false": {
+      "model": "just_spikes:block/stone_spikes"
+    },
+    "blunt=true,powered=false": {
+      "model": "just_spikes:block/stone_spikes_blunt"
+    },
+    "blunt=false,powered=true": {
+      "model": "just_spikes:block/stone_spikes_hidden"
+    },
+    "blunt=true,powered=true": {
+      "model": "just_spikes:block/stone_spikes_hidden"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "template": "minecraft:wooden_sword",
+  "block": "just_spikes:wooden_spikes",
+  "components": {
+    "minecraft:item_name": {
+      "translate": "block.just_spikes.wooden_spikes"
+    },
+    "!minecraft:tool": {}
+  }
+}

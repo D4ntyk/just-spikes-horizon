@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "just_spikes:netherite_spikes",
+          "modifier": {
+            "type": "minecraft:copy_components",
+            "source": "block_entity",
+            "include": [
+              "minecraft:custom_data",
+              "minecraft:enchantments",
+              "minecraft:custom_name",
+              "minecraft:repair_cost",
+              "minecraft:unbreakable",
+              "minecraft:lore"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

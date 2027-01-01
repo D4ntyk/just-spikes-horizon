@@ -1,0 +1,10 @@
+{
+  "template": "minecraft:diamond_sword",
+  "block": "just_spikes:diamond_spikes",
+  "components": {
+    "minecraft:item_name": {
+      "translate": "block.just_spikes.diamond_spikes"
+    },
+    "!minecraft:tool": {}
+  }
+}

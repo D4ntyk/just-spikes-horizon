@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:netherite_upgrade_smithing_template",
+  "base": "just_spikes:diamond_spikes",
+  "addition": "#minecraft:netherite_tool_materials",
+  "result": {
+    "id": "just_spikes:netherite_spikes"
+  }
+}

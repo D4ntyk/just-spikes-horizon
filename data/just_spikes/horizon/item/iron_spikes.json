@@ -1,0 +1,10 @@
+{
+  "template": "minecraft:iron_sword",
+  "block": "just_spikes:iron_spikes",
+  "components": {
+    "minecraft:item_name": {
+      "translate": "block.just_spikes.iron_spikes"
+    },
+    "!minecraft:tool": {}
+  }
+}

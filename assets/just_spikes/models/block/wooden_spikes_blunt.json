@@ -1,0 +1,6 @@
+{
+  "parent": "just_spikes:block/spikes_blunt",
+  "textures": {
+    "spike": "just_spikes:block/wooden_spikes_blunt"
+  }
+}

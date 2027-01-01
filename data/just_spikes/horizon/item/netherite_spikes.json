@@ -1,0 +1,10 @@
+{
+  "template": "minecraft:netherite_sword",
+  "block": "just_spikes:netherite_spikes",
+  "components": {
+    "minecraft:item_name": {
+      "translate": "block.just_spikes.netherite_spikes"
+    },
+    "!minecraft:tool": {}
+  }
+}
